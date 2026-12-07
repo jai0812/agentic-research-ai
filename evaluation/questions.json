@@ -1,0 +1,20 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the difference between a Python list and a tuple?",
+    "reference": "https://docs.python.org/3/tutorial/datastructures.html",
+    "note": "Lists are mutable; tuples are immutable. Verify on the supporting page."
+  },
+  {
+    "id": "q2",
+    "question": "What is the capital of Australia, and why is Sydney not the capital?",
+    "reference": "https://www.nca.gov.au/",
+    "note": "Canberra is the capital; chosen as a compromise between Sydney and Melbourne."
+  },
+  {
+    "id": "q3",
+    "question": "What is the difference between Git merge and Git rebase?",
+    "reference": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+    "note": "merge preserves history with a merge commit; rebase rewrites/replays commits for a linear history."
+  }
+]

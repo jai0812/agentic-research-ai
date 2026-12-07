@@ -1,0 +1,8 @@
+# Direct dependencies, pinned to the versions resolved and tested on
+# 2026-12-07 (Python 3.12.16, macOS arm64). Transitive deps are reproducible
+# from these pins; see docs/model-provenance.md for the full environment.
+ollama==0.6.5
+ddgs==9.16.1
+streamlit==1.68.0
+pydantic==2.14.4
+pytest==9.2.0
